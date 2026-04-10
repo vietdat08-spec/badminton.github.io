@@ -1,0 +1,435 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    margin: 0px;
+}
+.hinhanh{
+    width: 100px;
+}
+.hinhanh2{
+    width: 100%;
+    height:auto;
+}
+.account{
+    margin-left: 20px;
+    display: flex;
+}
+a{
+    text-decoration: none;
+}
+.account a{
+    
+    color: black;
+}
+:hover.nav-link1{
+    color: blue;
+    
+}
+:hover.nav-link2{
+    color: blue;
+    
+}
+.list{
+    color: red;
+    font-weight: bolder;
+    width: 300px;
+}
+.datsan{
+    display: flex;
+}
+.input1{
+    padding: 5px;
+
+}
+input{
+    width: 200px;
+    height: 40px;
+    
+}
+#row{
+    width: 400px;
+    margin: 10px;
+}
+.row{
+    width: 100%;
+}
+.continue{
+   text-align: center;
+}
+.trang-thai{
+    list-style: none;
+}
+.trang-thai li{
+    height: 35px ;
+    margin: 10px;
+    padding: 5px;
+    width: 400px ;
+}
+
+
+.BLUE{
+    width: 400PX;
+    height: 50PX;
+    margin-bottom: 40PX;
+    border-radius: 15PX;
+}
+.well{
+    
+   display: flex;
+  
+   width: 100%;
+   list-style: none ;
+  
+   
+   
+   
+    
+}
+.container{
+    width: 100%;
+    flex-wrap: wrap;
+    
+}
+
+.welcome{
+   width: 100%;
+   display: flex;
+    justify-self: center;
+   position: relative;
+}
+.seat-group-item{
+    width: 800px;
+    background-color: aqua;
+}
+.book-time-item{
+    width: 80px;
+    height: 80px;
+    padding: 20px;
+    
+    border: 2px solid grey;
+    cursor: pointer;
+
+}
+
+ @media   (max-width: 1240px){
+ 
+    #datsan{
+    position: relative;
+    top: 700px;
+    right: 500px;
+    
+}
+#row{
+    justify-content: center;
+}
+    
+}    
+
+@media   (max-width: 1440px){
+.well{
+    width: 100px;
+    position: relative;
+    left: -100px;
+}
+.seat-group-item{
+    width: 650px;
+    background-color: aqua;
+}
+.book-time-item{
+    width: 65px;
+    height: 80px;
+    padding: 20px;
+    
+    border: 2px solid grey;
+    cursor: pointer;
+
+}
+
+
+
+}
+li{
+    list-style: none;
+}
+footer{
+        background: #343434;
+        padding-top: 50px;
+        position: relative;
+         
+        top: 0px;
+    }
+     .contact li{
+    text-align:start;
+        
+ }
+    .contact{
+        padding: 0px;
+        width: auto;
+        justify-self: center;
+        
+    }
+    .container-fluid{
+        width: 100%;
+        margin: auto;
+        display: flex;
+        justify-content:center;
+    }
+    .footer-content{
+        width: 33.3%;
+        justify-items: center;
+    }
+    h3{
+        font-size: 28px;
+        margin-bottom: 15px;
+        text-align: center;
+        color: #fff;
+    }
+    .footer-content p{
+        width:190px;
+        margin: auto;
+        padding: 7px;
+    }
+    .footer-content ul{
+        text-align: center;
+    }
+    .list{
+        padding: 0;
+        
+    }
+    .list li{
+        width: auto;
+        text-align: center;
+        list-style-type:none;
+        padding: 7px;
+        position: relative;
+    }
+    .list li::before{
+        content: '';
+        position: absolute;
+        transform: translate(-50%,-50%);
+        left: 50%;
+        top: 100%;
+        width: 0;
+        height: 2px;
+        background: greenyellow;
+        transition-duration: .5s;
+    }
+    .list li:hover::before{
+        width: 70px;
+    }
+    .social-icons{
+        text-align: center;
+        padding: 0;
+    }
+    .social-icons li{
+        display: inline-block;
+        text-align: center;
+        padding: 5px;
+    }
+    .social-icons i{
+        color: white;
+        font-size: 25px;
+    }
+    .list a{
+        text-decoration: none;
+        color: white;
+    }
+    .foot:hover{
+        color: greenyellow;
+    }
+    .social-icons i:hover{
+        color: greenyellow;
+    }
+    .bottom-bar{
+        background: greenyellow;
+        text-align: center;
+        padding: 10px 0;
+        margin-top: 50px;
+    }
+    .bottom-bar p{
+        color: white;
+        margin: 0;
+        font-size: 16px;
+        padding: 7px;
+    }
+    .list li a{
+        color: white;
+    }
+iframe{
+    justify-self: center;
+}
+
+
+@media   (max-width: 426px){
+    .contact li{
+        
+        text-align: center;
+        
+        justify-self: center;
+        
+    }
+    .contact{
+        padding: 0px;
+        width: auto;
+        
+    }
+    .container-fluid{
+        display: inline-block;
+        justify-items: center;
+    }
+    iframe{
+        width: 100px;
+        height: auto;
+    }
+}
+
+.binhluan{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    width: 100%;
+   
+}
+.page-title{
+    text-align: start;
+}
+.comingsoon{
+    justify-self: center;
+ margin: 100px;
+}
+.store-mc{
+    padding: 20px 60px 20px 60px;
+}
+.news-row {
+  display: flex;
+   justify-content: center;
+   
+   width: 100%;
+   
+   
+}
+.steve{
+    height: auto;
+    width: 100%;
+    
+    z-index: -1;
+    
+}
+
+.price{
+   
+ position: absolute;
+ top: 200px;
+}
+.item{
+    list-style: none;
+   position: relative;
+   
+}
+.price-name{
+    position: absolute;
+    top: 220px;
+    list-style: none;
+}
+h1{
+    text-align: center;
+}
+.store{
+    top: 560px;
+}
+
+.menu-list {
+    
+    height: auto;
+    justify-self: center;
+    
+    
+}
+.list-game{
+    width: 100%;
+    max-width: 1500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-left:0px ;
+    margin-bottom: 0px;
+}
+ .list-game li{
+    margin-left: 25px;
+    width: 300px;
+    height: 350px;
+    background-color: #343434;
+    padding:  10px;
+   
+    margin: 10px;
+    display: flex;
+     flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+
+ }
+.menu-list h6{
+    font-weight: bold;
+ }
+ h6:hover{
+text-decoration: underline;
+
+ }
+ .menu-list p{
+    color: #7d7373;
+ }
+.container .row  .list-game{
+    display: flex;
+    flex-wrap: wrap;
+    /* margin: 0px 20px 0 20px; */
+
+}
+.product-name{
+    background-color: grey;
+    width: 200px;
+    position: absolute;
+    left: 0px;
+}
+.menu-list{
+     background-color: #343434;
+    text-align: left;
+    
+   
+    
+}
+.mode2{
+    
+  position: absolute;
+  bottom: 10px;
+}
+.name{
+    text-align: left;
+}
+
+ .name ,
+ .mode{
+    color: #fff;
+}
+.mode{
+    margin: 0px;
+}
+
+.menu-list{
+    outline: none;
+    border: none;
+    box-shadow: none;
+}
+.binhluan{
+    justify-self: center;
+}
+.flex-row{
+    display: flex;
+}
+button{
+    height: 35px;
+    width: auto;
+    margin: 2px;
+}
+input{
+    width: 100%;
+}
