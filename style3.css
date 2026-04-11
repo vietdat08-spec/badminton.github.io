@@ -433,3 +433,88 @@ button{
 input{
     width: 100%;
 }
+
+.donggop{
+  
+  justify-items: center;
+  width: 100%;
+  margin: 10px;
+  
+}
+.phanykien{
+  width: 500px;
+  height: 30px;
+  border-radius: 15px;
+}
+#ykien{
+  height: 70px;
+}
+.feedback-input {
+  width: 100%;          /* Chiều rộng chiếm hết khung chứa */
+  min-height: 150px;    /* Chiều cao tối thiểu */
+  padding: 15px;        /* Khoảng cách từ chữ đến viền */
+  border: 1px solid #ccc; /* Màu viền */
+  border-radius: 8px;   /* Bo góc nhẹ cho hiện đại */
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+    
+  box-sizing: border-box; 
+}
+a{
+    color: #121e1e;
+}
+
+.phanykien{
+  width: 100%;
+}
+textarea{
+  resize: none;
+}
+.feedback-input2 {
+  width: 100%;          /* Chiều rộng chiếm hết khung chứa */
+  min-height: 2px;    /* Chiều cao tối thiểu */
+  padding: 15px;        /* Khoảng cách từ chữ đến viền */
+  border: 1px solid #ccc; /* Màu viền */
+  border-radius: 8px;   /* Bo góc nhẹ cho hiện đại */
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+    
+  box-sizing: border-box; 
+}
+.listykien{
+  width: 1000px;
+  background-color: #ebe6e6;
+  padding: 20px;
+  border-radius: 15px;
+}
+@media (width =1024px){
+  .listykien{
+  width: 400px;
+}
+}
+@media (width <769px){
+  .listykien{
+  width: 230px;
+}
+}
+.sendbutton{
+  height: 40px;
+  width: 60px;
+  border: 2px solid #254d4d;
+  padding: 3px;
+  border-radius: 5px;
+  
+}
+:hover.sendbutton{
+  height: 40px;
+  width: 60px;
+  border: 2px solid #254d4d;
+  padding: 3px;
+  border-radius: 5px;
+  background-color: #121e1e;
+  color: #ffffff;
+  
+}
+.inputlll{
+    padding: 0px;
+}
